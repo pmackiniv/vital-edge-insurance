@@ -147,11 +147,11 @@ const strategicPages: ResourcePage[] = [
     slug: "turning-65-medicare",
     eyebrow: "Turning 65",
     title: "Turning 65 Medicare Timeline",
-    metaTitle: "Turning 65 Medicare Help Across 12 States | Vital Edge Insurance",
+    metaTitle: `Turning 65 Medicare Help Across ${licensedStateNames.length} States | Vital Edge Insurance`,
     description:
-      "Turning 65? Get Medicare enrollment guidance in St. Johns County and across 12 licensed states. Review employer coverage, prepare your questions, and book a consultation.",
+      `Turning 65? Get Medicare enrollment guidance in St. Johns County and across ${licensedStateNames.length} licensed states. Review employer coverage, prepare your questions, and book a consultation.`,
     heroSubtitle:
-      "Know when to enroll, how employer coverage fits, and what to bring. Personal guidance for St. Johns County, Nocatee, Jacksonville, and residents across our 12 licensed states.",
+      `Know when to enroll, how employer coverage fits, and what to bring. Personal guidance for St. Johns County, Nocatee, Jacksonville, and residents across our ${licensedStateNames.length} licensed states.`,
     leadCategory: "Turning 65",
     audience: "People approaching Medicare age",
     primaryCtaLabel: "Book a Turning 65 Appointment",
@@ -188,7 +188,7 @@ const strategicPages: ResourcePage[] = [
         ],
       },
       {
-        title: "Turning 65 help across 12 licensed states",
+        title: `Turning 65 help across ${licensedStateNames.length} licensed states`,
         paragraphs: [
           `Vital Edge Insurance serves residents of ${licensedStateNames.slice(0, -1).join(", ")}, and ${licensedStateNames.at(-1)}. You can request a conversation even if you live outside Northeast Florida.`,
           "Select your state and share your county or ZIP code when you request guidance. We start with your Medicare Part A and Part B dates and current coverage. Plan availability, carrier appointments, enrollment requirements, and provider access must be checked for your location and circumstances.",
@@ -235,7 +235,7 @@ const strategicPages: ResourcePage[] = [
     links: [
       { label: "Medicare help in St. Johns County", href: "/st-johns-county-medicare-help" },
       { label: "Medicare help in Nocatee", href: "/nocatee-medicare-help" },
-      { label: "Our 12 licensed states", href: "/licensed-states" },
+      { label: `Our ${licensedStateNames.length} licensed states`, href: "/licensed-states" },
       ...coreLinks.filter((link) => link.href !== "/turning-65-medicare"),
     ],
   },
