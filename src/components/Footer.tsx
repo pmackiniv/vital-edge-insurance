@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Container } from "@/components/Container";
 import { BottomFinePrint } from "@/components/BottomFinePrint";
-import { serviceAreaStatement, site } from "@/lib/site";
+import { site } from "@/lib/site";
 import {
   externalLinkProps,
   FACEBOOK,
@@ -20,7 +20,7 @@ export function Footer() {
           <div>
             <div className="text-sm font-semibold text-white">{site.name}</div>
             <p className="mt-2 text-sm leading-6 text-white/80">
-              Independent guidance for individuals, families, and small businesses. {serviceAreaStatement}
+              Independent guidance for individuals, families, and small businesses. Headquartered in Florida. Coverage options vary by location.
             </p>
             <div className="mt-3 space-y-1 text-sm">
               <a className="block text-white/80 hover:text-white" href={`tel:${site.phoneE164}`}>
