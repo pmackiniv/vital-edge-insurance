@@ -8,7 +8,7 @@ import "./home-redesign.css";
 
 export const metadata: Metadata = {
   title: "Medicare & Health Insurance in Jacksonville | Vital Edge Insurance",
-  description: "Get one-on-one Medicare help from Patrick Mackin IV. Serving Jacksonville, St. Johns County, Nocatee and 13 licensed states. Book a call or compare available plans online.",
+  description: "Get one-on-one Medicare help from Patrick Mackin IV in Jacksonville, St. Johns County, and Nocatee. Book a call or compare available plans online.",
   alternates: { canonical: absoluteUrl("/") },
 };
 
@@ -29,7 +29,7 @@ export default function HomePage() {
 <h1 id="hero-title">Find Medicare<br />that fits <em>you.</em></h1>
 <a className="button hero-cta" href="#start">Explore Medicare options</a>
 </div></div></section>
-<section id="patrick" className="broker-strip" aria-label="Meet your broker"><div className="wrap broker-inner"><Image unoptimized src="/images/team/patrick-professional-headshot-320.jpg" width={96} height={96} alt="Patrick Mackin IV" decoding="async" /><div><strong>Meet Patrick Mackin IV</strong><p>Licensed insurance broker · Serving 13 states</p></div><Link href="/about">About Patrick</Link></div></section>
+<section id="patrick" className="broker-strip" aria-label="Meet your broker"><div className="wrap broker-inner"><Image unoptimized src="/images/team/patrick-professional-headshot-320.jpg" width={96} height={96} alt="Patrick Mackin IV" decoding="async" /><div><strong>Meet Patrick Mackin IV</strong><p>Licensed insurance broker</p></div><Link href="/about">About Patrick</Link></div></section>
 <section id="start" className="wrap tasks"><div className="section-head"><p className="kicker">START HERE</p><h2>Let’s get you started.</h2><p>Choose what you need. No sign-up.</p></div>
 <div className="cards">
 <button type="button" data-topic="turning" className="card"><span className="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="6" width={16} height={15} rx="2"/><path d="M4 10h16M8 3v6m8-6v6m-7 6h6m-3-3v6"/></svg></span><strong>I’m turning 65</strong><span>See when to sign up and what to do first.</span><b>See my first steps</b></button>
