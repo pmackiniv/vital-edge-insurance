@@ -13,14 +13,14 @@ import { absoluteUrl, serviceAreaStatement, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Vital Edge Insurance",
   description:
-    `Vital Edge Insurance is headquartered in Florida and serves clients across 12 states and growing with independent guidance for ACA, Medicare, ancillary, and small business health insurance.`,
+    `Vital Edge Insurance is based in Florida and offers independent guidance for ACA, Medicare, ancillary, and small business health insurance.`,
   alternates: {
     canonical: absoluteUrl("/about"),
   },
   openGraph: {
     title: "About Vital Edge Insurance",
     description:
-      "Licensed health insurance guidance with Florida headquarters and a 12-state approved service footprint.",
+      "Licensed health insurance guidance from a Florida-based licensed broker.",
     url: absoluteUrl("/about"),
   },
 };

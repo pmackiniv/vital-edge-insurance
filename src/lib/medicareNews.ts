@@ -26,7 +26,7 @@ export const MANDATORY_CMS_DISCLAIMER =
 export const LOOKUP_FALLBACK_LINE = "Can't find the plan you're looking for? Call me!";
 
 export const PATRICK_POSITIONING_LINE =
-  "I am Patrick Mackin IV, founder of Vital Edge Insurance and an independent licensed Medicare broker (NPN 21729046, FL License #G275791) serving clients across 13 states. I am the product: a real person who works for my clients all through 2027 and for the rest of their lives, not someone who disappears after an enrollment.";
+  "I am Patrick Mackin IV, founder of Vital Edge Insurance and an independent licensed Medicare broker (NPN 21729046, FL License #G275791) based in Florida. I am the product: a real person who works for my clients all through 2027 and for the rest of their lives, not someone who disappears after an enrollment.";
 
 export const medicareNewsArticles: MedicareNewsArticle[] = [
   {
@@ -200,7 +200,7 @@ export const medicareNewsArticles: MedicareNewsArticle[] = [
         heading: "Check Your 2027 Plan Lineup Before December 7",
         paragraphs: [
           "Never assume your current plan kept the same extras for 2027. Take a few minutes to check your ZIP code, confirm that your doctors stay in network, verify your prescriptions, and see how your 2027 benefits compare.",
-          "I work one-on-one with clients across 13 states, and I stay with you all through 2027 and for life so benefit surprises never catch you off guard.",
+          "I work one-on-one with clients, and I stay with you all through 2027 and for life so benefit surprises never catch you off guard.",
         ],
       },
     ],

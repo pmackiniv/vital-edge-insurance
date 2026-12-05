@@ -8,14 +8,14 @@ import { absoluteUrl, serviceAreaStatement, site } from "@/lib/site";
 import { StructuredData } from "@/components/StructuredData";
 
 export const metadata: Metadata = {
-  title: "Medicare Guidance Across 13 States | Vital Edge Insurance",
+  title: "Medicare Guidance | Vital Edge Insurance",
   description:
-    "Vital Edge Insurance provides Medicare education on Original Medicare, Medicare Advantage, Medigap, Part D, and SNP pathways. Headquartered in Florida and serving clients across 13 licensed states and growing.",
+    "Vital Edge Insurance provides Medicare education on Original Medicare, Medicare Advantage, Medigap, Part D, and SNP pathways. Based in Jacksonville, Florida. Check plan availability by ZIP code.",
   alternates: {
     canonical: absoluteUrl("/medicare"),
   },
   openGraph: {
-    title: "Medicare Guidance Across 13 States | Vital Edge Insurance",
+    title: "Medicare Guidance | Vital Edge Insurance",
     description:
       "Licensed Medicare education on coverage pathways, provider access, prescriptions, cost exposure, and appointment-based plan-specific next steps.",
     url: absoluteUrl("/medicare"),
@@ -160,11 +160,10 @@ export default function Page() {
     <Container className="py-12">
       <div className="space-y-10">
         <section className="rounded-3xl border border-[var(--ve-teal)]/10 bg-white p-6 shadow-[0_22px_70px_rgba(15,23,42,0.08)] md:p-8">
-          <h2 className="font-display text-3xl font-bold tracking-normal text-[var(--ve-teal)]">Medicare in Florida and the 13 States We Serve</h2>
+          <h2 className="font-display text-3xl font-bold tracking-normal text-[var(--ve-teal)]">Medicare basics and local plan availability</h2>
           <div className="mt-4 space-y-3 font-sans text-sm leading-7 text-slate-700">
             <p>
-              Vital Edge is headquartered in Florida and serves clients across 13 licensed states (AZ, FL, GA, LA, MI,
-              NC, OH, PA, SC, TN, TX, WA, and WI). Medicare generally
+              Medicare generally
               starts with Part A and Part B, known as Original Medicare. Medicare.gov explains that Original Medicare
               lets you use any doctor or hospital that takes Medicare, anywhere in the United States.
             </p>

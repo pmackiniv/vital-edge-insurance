@@ -45,7 +45,7 @@ const faqs = [
   {
     question: "Can Vital Edge Insurance help me if I live outside Florida?",
     answer:
-      "Yes. Vital Edge Insurance is headquartered in Florida and serves clients across 13 states and growing. Availability still depends on your state, county, ZIP code, carrier appointment, eligibility, and enrollment timing.",
+      "Yes. Vital Edge Insurance is based in Florida. Availability depends on your state, county, ZIP code, carrier appointment, eligibility, and enrollment timing.",
   },
   {
     question: "Can I get Medicare plan-specific guidance online?",
@@ -82,7 +82,7 @@ export default function Page() {
     <>
       <PremiumInteriorHero
         eyebrow="Licensed State Footprint"
-        title="Headquartered in Florida. Serving clients across 13 states and growing."
+        title="Based in Florida. Check availability where you live."
         subtitle={`${serviceAreaStatement} Every plan-specific review still starts with state, county, ZIP code, eligibility, and carrier-appointment checks.`}
         actions={[
           { label: "Request a Call", href: "/contact?topic=licensed-states", kind: "primary" },
