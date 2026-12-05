@@ -160,7 +160,7 @@ const values = [
 
 const whyItems = [
   { label: "Personal Guidance", icon: "person" as const },
-  { label: "Licensed in 13 States", icon: "pin" as const },
+  { label: "Check availability by ZIP", icon: "pin" as const },
   { label: "No Pressure. Clear Guidance.", icon: "shield" as const },
   { label: "Ongoing Support", icon: "phone" as const },
 ];
@@ -361,7 +361,7 @@ export default function HomePageClient() {
               </div>
             </div>
             {/*
-              These were plain divs, so the twelve state pages had exactly one
+              These were plain divs, so the state pages had exactly one
               internal link path — from /licensed-states. Linking them from the
               homepage puts each state page one click from the site's strongest
               page and gives crawlers a direct route to all twelve. Guarded

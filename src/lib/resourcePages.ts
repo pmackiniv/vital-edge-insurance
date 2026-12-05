@@ -78,7 +78,7 @@ const strategicPages: ResourcePage[] = [
     slug: "medicare-101",
     eyebrow: "Medicare 101",
     title: "Medicare 101 Education",
-    metaTitle: "Medicare 101 Education Across 12 States | Vital Edge Insurance",
+    metaTitle: "Medicare 101 Education | Vital Edge Insurance",
     description:
       "Plain-language Medicare 101 education from Vital Edge Insurance covering Original Medicare, Medicare Advantage, Medigap, Part D, enrollment timing, networks, prescriptions, and pharmacies.",
     heroSubtitle:
@@ -90,7 +90,7 @@ const strategicPages: ResourcePage[] = [
     secondaryCtaLabel: "Turning 65 Timeline",
     secondaryCtaHref: "/turning-65-medicare",
     serviceType: "Medicare education",
-    areaServed: "Florida headquarters and 12-state approved service footprint",
+    areaServed: "Florida and other licensed service areas",
     cards: [
       {
         title: "Original Medicare",
@@ -147,11 +147,11 @@ const strategicPages: ResourcePage[] = [
     slug: "turning-65-medicare",
     eyebrow: "Turning 65",
     title: "Turning 65 Medicare Timeline",
-    metaTitle: `Turning 65 Medicare Help Across ${licensedStateNames.length} States | Vital Edge Insurance`,
+    metaTitle: "Turning 65 Medicare Help | Vital Edge Insurance",
     description:
-      `Turning 65? Get Medicare enrollment guidance in St. Johns County and across ${licensedStateNames.length} licensed states. Review employer coverage, prepare your questions, and book a consultation.`,
+      "Turning 65? Get Medicare enrollment guidance, review how employer coverage fits, prepare your questions, and book a consultation.",
     heroSubtitle:
-      `Know when to enroll, how employer coverage fits, and what to bring. Personal guidance for St. Johns County, Nocatee, Jacksonville, and residents across our ${licensedStateNames.length} licensed states.`,
+      "Know when to enroll, how employer coverage fits, and what to bring. Get personal guidance in St. Johns County, Nocatee, Jacksonville, and other licensed areas.",
     leadCategory: "Turning 65",
     audience: "People approaching Medicare age",
     primaryCtaLabel: "Book a Turning 65 Appointment",
@@ -188,7 +188,7 @@ const strategicPages: ResourcePage[] = [
         ],
       },
       {
-        title: `Turning 65 help across ${licensedStateNames.length} licensed states`,
+        title: "Turning 65 help where you live",
         paragraphs: [
           `Vital Edge Insurance serves residents of ${licensedStateNames.slice(0, -1).join(", ")}, and ${licensedStateNames.at(-1)}. You can request a conversation even if you live outside Northeast Florida.`,
           "Select your state and share your county or ZIP code when you request guidance. We start with your Medicare Part A and Part B dates and current coverage. Plan availability, carrier appointments, enrollment requirements, and provider access must be checked for your location and circumstances.",
@@ -235,7 +235,7 @@ const strategicPages: ResourcePage[] = [
     links: [
       { label: "Medicare help in St. Johns County", href: "/st-johns-county-medicare-help" },
       { label: "Medicare help in Nocatee", href: "/nocatee-medicare-help" },
-      { label: `Our ${licensedStateNames.length} licensed states`, href: "/licensed-states" },
+      { label: "View our licensed states", href: "/licensed-states" },
       ...coreLinks.filter((link) => link.href !== "/turning-65-medicare"),
     ],
   },
@@ -564,7 +564,7 @@ const strategicPages: ResourcePage[] = [
     secondaryCtaLabel: "Medicare 101",
     secondaryCtaHref: "/medicare-101",
     serviceType: "Medicare appointment documentation",
-    areaServed: "Florida headquarters and 12-state approved service footprint",
+    areaServed: "Florida and other licensed service areas",
     cards: [
       {
         title: "You choose the topics",
@@ -789,7 +789,7 @@ const wisconsinPage: ResourcePage = {
     {
       title: "About your licensed broker",
       paragraphs: [
-        "Patrick Mackin IV is an independent licensed Medicare broker (National Producer Number 21729046, Florida Resident License #G275791) serving clients across 13 licensed states including Wisconsin. Producer records can be verified through the Wisconsin Office of the Commissioner of Insurance linked below.",
+        "Patrick Mackin IV is an independent licensed Medicare broker (National Producer Number 21729046, Florida Resident License #G275791) licensed in Wisconsin. Producer records can be verified through the Wisconsin Office of the Commissioner of Insurance linked below.",
       ],
     },
     {
@@ -816,7 +816,7 @@ const wisconsinPage: ResourcePage = {
     {
       question: "Is Vital Edge Insurance licensed to help Wisconsin residents?",
       answer:
-        "Yes. Patrick Mackin IV (NPN 21729046) serves Medicare clients across 13 licensed states including Wisconsin. You can verify producer licensing through the Wisconsin Office of the Commissioner of Insurance at oci.wi.gov.",
+        "Yes. Patrick Mackin IV (NPN 21729046) is licensed in Wisconsin. You can verify producer licensing through the Wisconsin Office of the Commissioner of Insurance at oci.wi.gov.",
     },
     {
       question: "Where can Wisconsin residents get free unbiased Medicare counseling?",
@@ -967,7 +967,7 @@ const localPages: ResourcePage[] = [
   ["jacksonville", "Jacksonville", "Jacksonville Medicare Help", "Local Medicare guidance based in Jacksonville with attention to doctors, hospitals, pharmacies, prescriptions, and appointment-based reviews."],
   ["duval-county", "Duval County", "Duval County Medicare Help", "Duval County Medicare education for provider network review, pharmacy access, prescriptions, and coverage timing."],
   ["st-johns-county", "St. Johns County", "St. Johns County Medicare Help", "St. Johns County Medicare guidance for families reviewing doctors, pharmacies, prescriptions, and county-specific availability."],
-  ["mandarin", "Mandarin", "Mandarin Medicare Help", "Mandarin-area Medicare education from a Florida-headquartered licensed agent serving clients across 13 states and growing."],
+  ["mandarin", "Mandarin", "Mandarin Medicare Help", "Mandarin-area Medicare education from a Florida-based licensed agent."],
   ["ponte-vedra", "Ponte Vedra", "Ponte Vedra Medicare Help", "Ponte Vedra Medicare education for provider access, prescription review, pharmacy preferences, and timing questions."],
   ["nocatee", "Nocatee", "Nocatee Medicare Help", "Nocatee Medicare guidance for people approaching 65, still working, or helping a family member compare coverage paths."],
 ].map(([slugBase, areaName, title, subtitle]) => ({

@@ -31,7 +31,7 @@ export function readAnalyticsEnabled() {
  *
  * Vercel Analytics is first-party and cookieless -- it sets no cookies, does no
  * cross-site tracking, and collects no direct identifiers. Vital Edge serves US
- * consumers only (licensed in 12 states, no EU targeting), and US state privacy
+ * consumers only (US service areas, no EU targeting), and US state privacy
  * laws require opt-out for sale/sharing and targeted advertising rather than
  * prior consent for first-party measurement. A blocking banner would also sit on
  * a lead-capture surface and cost conversions for no compliance gain.

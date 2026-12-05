@@ -34,7 +34,7 @@ export default function MedicareNewsIndexPage() {
       <PremiumInteriorHero
         eyebrow="2027 Medicare News Hub"
         title="Plain-Language 2027 Medicare Updates"
-        subtitle="Verified facts for Medicare beneficiaries across 13 licensed states, explained clearly without sales pressure."
+        subtitle="Verified facts for Medicare beneficiaries explained clearly without sales pressure."
         actions={[
           { label: "Check Your 2027 Plans", href: PLANENROLL, kind: "primary", external: true },
           { label: "Book an Annual Review", href: MEDICARE_REVIEW_BOOKING_URL, kind: "gold", external: true },

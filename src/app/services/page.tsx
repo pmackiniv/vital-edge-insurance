@@ -67,7 +67,7 @@ export default function Page() {
                 alt: "Warm beach horizon used in the Vital Edge visual system",
               },
               {
-                title: "12 states and growing",
+                title: "Check availability where you live",
                 description: "Guidance starts with education, then state, county, ZIP, and eligibility checks.",
                 href: "/licensed-states",
                 image: "/images/hero/hero-beach-16x9-1920x1080.webp",
@@ -213,7 +213,7 @@ export default function Page() {
               <li>What should I bring to a first coverage call?</li>
               <li>How do I know which enrollment window applies?</li>
               <li>Can you explain coverage options without recommending a plan?</li>
-              <li>Which of the 12 approved service states can Vital Edge help with?</li>
+              <li>Can Vital Edge help where I live?</li>
             </ul>
             <p className="mt-3 text-sm text-slate-700">
               We provide education-first guidance and route plan-specific decisions to a licensed agent.
