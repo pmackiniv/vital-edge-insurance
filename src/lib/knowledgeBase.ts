@@ -25,8 +25,33 @@ export const resources: ResourceItem[] = [
     slug: "medicare-still-working",
     title: "Medicare when still working",
     summary: "Employer coverage, Part B timing, and creditable coverage review for workers past 65.",
-    tags: ["medicare", "group"],
+    tags: ["medicare"],
     href: "/medicare-still-working",
+  },
+  {
+    slug: "new-to-medicare",
+    title: "New to Medicare",
+    summary: "Primer on Medicare parts, enrollment windows, and what to prepare.",
+    tags: ["medicare"],
+  },
+  {
+    slug: "medicare-coverage-pathways",
+    title: "Medicare coverage pathways",
+    summary: "Client-friendly overview of Original Medicare, Medicare Advantage, Medigap, Part D, provider access, prescriptions, cost exposure, and county-specific availability.",
+    tags: ["medicare", "medigap"],
+  },
+  {
+    slug: "medicare-supplement-medigap",
+    title: "Medicare Supplement (Medigap)",
+    summary: "How Medicare Supplement plans pair with Original Medicare, what they cover, and who they tend to fit, for people who prefer that path over Medicare Advantage.",
+    tags: ["medicare", "medigap"],
+    href: "/medicare",
+  },
+  {
+    slug: "part-d-basics",
+    title: "Part D basics",
+    summary: "Overview of Part D prescription coverage and timing.",
+    tags: ["medicare", "prescriptions"],
   },
   {
     slug: "medicare-extra-help-lis",
@@ -43,64 +68,51 @@ export const resources: ResourceItem[] = [
     href: "/medicare-and-medicaid",
   },
   {
-    slug: "new-to-medicare",
-    title: "New to Medicare",
-    summary: "Primer on Medicare parts, enrollment windows, and what to prepare.",
+    slug: "plan-ending-sep",
+    title: "When a plan ends or leaves your area",
+    summary: "What a plan termination or non-renewal means, the Special Enrollment Period it opens, and why the replacement decision should start from doctors, prescriptions, and timing.",
     tags: ["medicare"],
+    href: "/medicare",
   },
   {
-    slug: "medicare-coverage-pathways",
-    title: "Medicare coverage pathways",
-    summary: "Client-friendly overview of Original Medicare, Medicare Advantage, Medigap, Part D, provider access, prescriptions, cost exposure, and county-specific availability.",
-    tags: ["medicare", "medigap"],
+    slug: "ancillary-coverage",
+    title: "Coverage that fills Medicare's gaps",
+    summary: "Dental, vision, hearing, hospital indemnity, cancer, accident, and ambulance coverage that pairs with Medicare, and how to think about which gaps matter most.",
+    tags: ["medicare", "ancillary"],
+    href: "/ancillary",
   },
   {
-    slug: "part-d-basics",
-    title: "Part D basics",
-    summary: "Overview of Part D prescription coverage and timing.",
-    tags: ["medicare", "prescriptions"],
+    slug: "dental-vision-hearing",
+    title: "Dental, vision, and hearing coverage",
+    summary: "Standalone dental, vision, and hearing options for costs Original Medicare does not cover.",
+    tags: ["ancillary"],
+    href: "/ancillary",
   },
   {
-    slug: "aca-subsidies-overview",
-    title: "ACA subsidies overview",
-    summary: "Education on premium tax credits, income estimates, household size, reporting changes, Special Enrollment Periods, and Marketplace source links.",
-    tags: ["aca"],
+    slug: "hospital-indemnity",
+    title: "Hospital indemnity coverage",
+    summary: "Cash-benefit hospital coverage that helps with hospital stays and related out-of-pocket costs alongside a Medicare plan.",
+    tags: ["ancillary"],
+    href: "/ancillary",
   },
   {
-    slug: "marketplace-sep-checklist",
-    title: "Marketplace SEP checklist",
-    summary: "Life events that can trigger a Special Enrollment Period.",
-    tags: ["aca"],
-  },
-  {
-    slug: "small-group-basics",
-    title: "Small group basics",
-    summary: "Overview of small group health coverage decisions.",
-    tags: ["group"],
-  },
-  {
-    slug: "ichra-explainer",
-    title: "ICHRA explainer",
-    summary: "Understanding ICHRA structures for employers and teams.",
-    tags: ["ichra", "group"],
-  },
-  {
-    slug: "off-exchange-vs-marketplace",
-    title: "Off-exchange vs marketplace",
-    summary: "When off-exchange plans may be considered.",
-    tags: ["off-exchange"],
+    slug: "cancer-accident-ambulance",
+    title: "Cancer, accident, and ambulance coverage",
+    summary: "Lump-sum cancer coverage, accident coverage, and ambulance benefits that protect against the bills Medicare leaves behind.",
+    tags: ["ancillary"],
+    href: "/ancillary",
   },
   {
     slug: "prescription-savings-basics",
     title: "Prescription savings basics",
     summary: "Ways to think about prescription costs and savings programs.",
-    tags: ["medicare", "aca", "prescriptions"],
+    tags: ["medicare", "prescriptions"],
   },
   {
     slug: "what-to-bring",
     title: "What to bring to an appointment",
-    summary: "Checklist of information to have ready before a discussion.",
-    tags: ["aca", "medicare", "group"],
+    summary: "Checklist of information to have ready before a discussion: Medicare card, doctor and hospital names, prescription list, and current coverage letters.",
+    tags: ["medicare"],
   },
 ];
 
@@ -108,23 +120,23 @@ export function resourcesForTopic(topic: string) {
   const normalized = topic.toLowerCase();
   if (!normalized) return resources.slice(0, 3);
 
-  if (normalized.includes("medicare")) {
-    return resources.filter((item) => item.tags.includes("medicare")).slice(0, 4);
-  }
-  if (normalized.includes("medigap")) {
+  if (normalized.includes("medigap") || normalized.includes("supplement")) {
     return resources.filter((item) => item.tags.includes("medigap")).slice(0, 4);
   }
-  if (normalized.includes("aca")) {
-    return resources.filter((item) => item.tags.includes("aca")).slice(0, 4);
+  if (
+    normalized.includes("ancillary") ||
+    normalized.includes("dental") ||
+    normalized.includes("vision") ||
+    normalized.includes("hearing") ||
+    normalized.includes("hospital") ||
+    normalized.includes("cancer") ||
+    normalized.includes("accident") ||
+    normalized.includes("ambulance")
+  ) {
+    return resources.filter((item) => item.tags.includes("ancillary")).slice(0, 4);
   }
-  if (normalized.includes("group") || normalized.includes("small")) {
-    return resources.filter((item) => item.tags.includes("group")).slice(0, 4);
-  }
-  if (normalized.includes("ichra")) {
-    return resources.filter((item) => item.tags.includes("ichra")).slice(0, 4);
-  }
-  if (normalized.includes("off")) {
-    return resources.filter((item) => item.tags.includes("off-exchange")).slice(0, 4);
+  if (normalized.includes("medicare")) {
+    return resources.filter((item) => item.tags.includes("medicare")).slice(0, 4);
   }
 
   return resources.slice(0, 3);
