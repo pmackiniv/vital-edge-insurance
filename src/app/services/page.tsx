@@ -67,7 +67,7 @@ export default function Page() {
                 alt: "Warm beach horizon used in the Vital Edge visual system",
               },
               {
-                title: "17 states and growing",
+                title: "Nationwide, and growing",
                 description: "Guidance starts with education, then state, county, ZIP, and eligibility checks.",
                 href: "/licensed-states",
                 image: "/images/hero/hero-beach-16x9-1920x1080.webp",
