@@ -4,6 +4,7 @@ import {
   ALLSTATE_HEALTH_SOLUTIONS_DVH,
   ALLSTATE_HEALTH_SOLUTIONS_SENIOR_INDEMNITY,
   PLANENROLL,
+  SUNFIRE_PLAN_NOTE,
   UHONE_ANCILLARY,
 } from "@/lib/externalLinks";
 import {
@@ -101,6 +102,7 @@ ${newsLines.join("\n")}
 3. Compare 2027 plans side by side
 
 - Self-Enroll Lookup: ${PLANENROLL}
+- Self-Enroll Note: ${SUNFIRE_PLAN_NOTE}
 - Book a 1-on-1 Review Call: ${MEDICARE_REVIEW_BOOKING_URL}
 - Call or text: ${site.phoneDisplay}
 - Lookup Fallback: ${LOOKUP_FALLBACK_LINE}
