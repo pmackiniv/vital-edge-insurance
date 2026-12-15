@@ -6,6 +6,7 @@ import {
   externalLinkProps,
   GBP_REVIEWS,
   PLANENROLL,
+  SUNFIRE_PLAN_NOTE,
   UHONE_ANCILLARY,
 } from "@/lib/externalLinks";
 import { MEDICARE_REVIEW_BOOKING_URL, site } from "@/lib/site";
@@ -32,13 +33,16 @@ export function ExternalLinks() {
       </div>
 
       <div className="mt-6 grid gap-4 md:grid-cols-3">
-        <a
-          href={PLANENROLL}
-          {...linkProps}
-          className="premium-small-button premium-small-button-primary"
-        >
-          Compare Medicare plans online
-        </a>
+        <div>
+          <a
+            href={PLANENROLL}
+            {...linkProps}
+            className="premium-small-button premium-small-button-primary"
+          >
+            Compare Medicare plans online
+          </a>
+          <p className="mt-2 font-sans text-xs leading-5 text-slate-600">{SUNFIRE_PLAN_NOTE}</p>
+        </div>
         <a
           href={UHONE_ANCILLARY}
           {...linkProps}
