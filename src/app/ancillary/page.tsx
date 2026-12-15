@@ -16,7 +16,7 @@ import {
   externalLinkProps,
   UHONE_ANCILLARY,
 } from "@/lib/externalLinks";
-import { absoluteUrl, site } from "@/lib/site";
+import { absoluteUrl, MEDICARE_REVIEW_BOOKING_URL, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Dental, Vision & Hospital Coverage | Vital Edge Insurance",
@@ -238,6 +238,13 @@ export default function Page() {
                 <Link href="/contact?topic=ancillary" className="premium-small-button premium-small-button-primary">
                   Request Ancillary Guidance
                 </Link>
+                <a
+                  href={MEDICARE_REVIEW_BOOKING_URL}
+                  {...externalLinkProps()}
+                  className="premium-small-button premium-small-button-gold"
+                >
+                  Book a Medicare Annual Review
+                </a>
                 <Link href="/medicare" className="premium-small-button premium-small-button-light">
                   Medicare Guidance
                 </Link>
