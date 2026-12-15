@@ -78,7 +78,7 @@ const strategicPages: ResourcePage[] = [
     slug: "medicare-101",
     eyebrow: "Medicare 101",
     title: "Medicare 101 Education",
-    metaTitle: "Medicare 101 Education Across 17 States | Vital Edge Insurance",
+    metaTitle: "Medicare 101 Education Nationwide | Vital Edge Insurance",
     description:
       "Plain-language Medicare 101 education from Vital Edge Insurance covering Original Medicare, Medicare Advantage, Medigap, Part D, enrollment timing, networks, prescriptions, and pharmacies.",
     heroSubtitle:
@@ -147,11 +147,11 @@ const strategicPages: ResourcePage[] = [
     slug: "turning-65-medicare",
     eyebrow: "Turning 65",
     title: "Turning 65 Medicare Timeline",
-    metaTitle: `Turning 65 Medicare Help Across ${licensedStateNames.length} States | Vital Edge Insurance`,
+    metaTitle: `Turning 65 Medicare Help Nationwide | Vital Edge Insurance`,
     description:
-      `Turning 65? Get Medicare enrollment guidance in St. Johns County and across ${licensedStateNames.length} licensed states. Review employer coverage, prepare your questions, and book a consultation.`,
+      `Turning 65? Get Medicare enrollment guidance in St. Johns County and nationwide. Review employer coverage, prepare your questions, and book a consultation.`,
     heroSubtitle:
-      `Know when to enroll, how employer coverage fits, and what to bring. Personal guidance for St. Johns County, Nocatee, Jacksonville, and residents across our ${licensedStateNames.length} licensed states.`,
+      `Know when to enroll, how employer coverage fits, and what to bring. Personal guidance for St. Johns County, Nocatee, Jacksonville, and residents nationwide.`,
     leadCategory: "Turning 65",
     audience: "People approaching Medicare age",
     primaryCtaLabel: "Book a Turning 65 Appointment",
@@ -188,7 +188,7 @@ const strategicPages: ResourcePage[] = [
         ],
       },
       {
-        title: `Turning 65 help across ${licensedStateNames.length} licensed states`,
+        title: `Turning 65 help nationwide`,
         paragraphs: [
           `Vital Edge Insurance serves residents of ${licensedStateNames.slice(0, -1).join(", ")}, and ${licensedStateNames.at(-1)}. You can request a conversation even if you live outside Northeast Florida.`,
           "Select your state and share your county or ZIP code when you request guidance. We start with your Medicare Part A and Part B dates and current coverage. Plan availability, carrier appointments, enrollment requirements, and provider access must be checked for your location and circumstances.",
@@ -235,7 +235,7 @@ const strategicPages: ResourcePage[] = [
     links: [
       { label: "Medicare help in St. Johns County", href: "/st-johns-county-medicare-help" },
       { label: "Medicare help in Nocatee", href: "/nocatee-medicare-help" },
-      { label: `Our ${licensedStateNames.length} licensed states`, href: "/licensed-states" },
+      { label: `The states we serve`, href: "/licensed-states" },
       ...coreLinks.filter((link) => link.href !== "/turning-65-medicare"),
     ],
   },
@@ -967,7 +967,7 @@ const localPages: ResourcePage[] = [
   ["jacksonville", "Jacksonville", "Jacksonville Medicare Help", "Local Medicare guidance based in Jacksonville with attention to doctors, hospitals, pharmacies, prescriptions, and appointment-based reviews."],
   ["duval-county", "Duval County", "Duval County Medicare Help", "Duval County Medicare education for provider network review, pharmacy access, prescriptions, and coverage timing."],
   ["st-johns-county", "St. Johns County", "St. Johns County Medicare Help", "St. Johns County Medicare guidance for families reviewing doctors, pharmacies, prescriptions, and county-specific availability."],
-  ["mandarin", "Mandarin", "Mandarin Medicare Help", "Mandarin-area Medicare education from a Florida-headquartered licensed agent serving clients across 17 states and growing."],
+  ["mandarin", "Mandarin", "Mandarin Medicare Help", "Mandarin-area Medicare education from a Florida-headquartered licensed agent serving clients nationwide."],
   ["ponte-vedra", "Ponte Vedra", "Ponte Vedra Medicare Help", "Ponte Vedra Medicare education for provider access, prescription review, pharmacy preferences, and timing questions."],
   ["nocatee", "Nocatee", "Nocatee Medicare Help", "Nocatee Medicare guidance for people approaching 65, still working, or helping a family member compare coverage paths."],
 ].map(([slugBase, areaName, title, subtitle]) => ({
