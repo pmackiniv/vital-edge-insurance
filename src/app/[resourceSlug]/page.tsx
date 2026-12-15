@@ -66,6 +66,11 @@ export default async function ResourcePage({ params }: { params: Promise<{ resou
     notFound();
   }
 
+  // The Turning 65 guide books its own Calendly event (its hero CTA). Point this
+  // band at that same event so the page never offers two different calendars.
+  const bandBookingUrl =
+    page.slug === "turning-65-medicare" ? page.primaryCtaHref : MEDICARE_REVIEW_BOOKING_URL;
+
   const url = absoluteUrl(`/${page.slug}`);
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -292,11 +297,11 @@ export default async function ResourcePage({ params }: { params: Promise<{ resou
                 </div>
                 <div>
                   <a
-                    href={MEDICARE_REVIEW_BOOKING_URL}
+                    href={bandBookingUrl}
                     {...externalLinkProps()}
                     className="font-semibold text-white underline underline-offset-4 hover:text-[var(--ve-gold)]"
                   >
-                    📅 Book a call: {MEDICARE_REVIEW_BOOKING_URL}
+                    📅 Book a call: {bandBookingUrl}
                   </a>
                 </div>
                 <div>
