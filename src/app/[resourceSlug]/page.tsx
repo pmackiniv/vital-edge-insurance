@@ -11,7 +11,7 @@ import {
   PremiumInteriorHero,
   PremiumLinkGrid,
 } from "@/components/PremiumInteriorPage";
-import { externalLinkProps, PLANENROLL } from "@/lib/externalLinks";
+import { externalLinkProps, PLANENROLL, SUNFIRE_PLAN_NOTE } from "@/lib/externalLinks";
 import { LOOKUP_FALLBACK_LINE, MANDATORY_CMS_DISCLAIMER } from "@/lib/medicareNews";
 import { absoluteUrl, MEDICARE_REVIEW_BOOKING_URL, site } from "@/lib/site";
 import { getResourcePage, resourcePages } from "@/lib/resourcePages";
@@ -290,6 +290,7 @@ export default async function ResourcePage({ params }: { params: Promise<{ resou
                     🔗 Self-enroll lookup: {PLANENROLL}
                   </a>
                 </div>
+                <p className="text-sm text-white/85">{SUNFIRE_PLAN_NOTE}</p>
                 <div>
                   <a
                     href={MEDICARE_REVIEW_BOOKING_URL}

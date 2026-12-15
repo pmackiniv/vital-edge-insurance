@@ -5,7 +5,7 @@ import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport } from "ai";
 import Link from "next/link";
 import { site } from "@/lib/site";
-import { PLANENROLL, externalLinkProps } from "@/lib/externalLinks";
+import { PLANENROLL, SUNFIRE_PLAN_NOTE, externalLinkProps } from "@/lib/externalLinks";
 
 const chatTransport = new DefaultChatTransport({ api: "/api/chat" });
 
@@ -299,6 +299,7 @@ export function AIChatPanel({ onPatrickHandoffNeeded, displayMode = "page" }: AI
       <nav aria-label="Chat next steps" className="flex shrink-0 flex-wrap gap-2 text-xs">
         <Link href="/schedule" className="btn btn-primary px-3 py-2">Book a call</Link>
         <a href={PLANENROLL} {...externalLinkProps()} className="btn btn-secondary px-3 py-2">Compare plans online</a>
+        <span className="basis-full text-[11px] leading-4 text-slate-500">{SUNFIRE_PLAN_NOTE}</span>
         <Link href="/turning-65-medicare" className="btn btn-secondary px-3 py-2">Turning 65 guide</Link>
       </nav>
       {!isWidget ? (

@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/lib/site";
-import { PLANENROLL } from "@/lib/externalLinks";
+import { PLANENROLL, SUNFIRE_PLAN_NOTE } from "@/lib/externalLinks";
 import { websiteScheduleUrl } from "@/lib/scheduling";
 
 type Destination = [label: string, href: string];
@@ -71,7 +71,7 @@ export default function HomeGuide() {
           {answer.steps && <ul>{answer.steps.map((step) => <li key={step}>{step}</li>)}</ul>}
           {answer.source && <p><a href={answer.source[1]}>{answer.source[0]}</a></p>}
           <div className="buttons">{answer.actions.map(([label, url], index) => <a key={url} className={`button ${index === 0 ? "solid" : "outline"}`} href={url}>{label}</a>)}</div>
-          {topic === "review" && <p>We do not offer every plan available in your area. Visit <a href="https://www.medicare.gov/">Medicare.gov</a> or call <a href="tel:+18006334227">1-800-MEDICARE</a> for all options.</p>}
+          {topic === "review" && <p>We do not offer every plan available in your area. {SUNFIRE_PLAN_NOTE} Visit <a href="https://www.medicare.gov/">Medicare.gov</a> or call <a href="tel:+18006334227">1-800-MEDICARE</a> for all options.</p>}
         </div>
         <div className="topic-list">{labels.map(([id, label]) => <button type="button" key={id} data-topic={id} aria-pressed={topic === id}>{label}</button>)}</div>
         <details className="search" ref={search}><summary>Look up a general topic</summary>

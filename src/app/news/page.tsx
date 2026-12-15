@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/Container";
 import { PremiumDisclosure, PremiumInteriorHero } from "@/components/PremiumInteriorPage";
-import { externalLinkProps, PLANENROLL } from "@/lib/externalLinks";
+import { externalLinkProps, PLANENROLL, SUNFIRE_PLAN_NOTE } from "@/lib/externalLinks";
 import {
   LOOKUP_FALLBACK_LINE,
   MANDATORY_CMS_DISCLAIMER,
@@ -109,6 +109,7 @@ export default function MedicareNewsIndexPage() {
                   🔗 Self-enroll lookup: {PLANENROLL}
                 </a>
               </div>
+              <p className="text-sm text-white/85">{SUNFIRE_PLAN_NOTE}</p>
               <div>
                 <a
                   href={MEDICARE_REVIEW_BOOKING_URL}

@@ -8,7 +8,7 @@ import {
   PremiumFeatureGrid,
   PremiumInteriorHero,
 } from "@/components/PremiumInteriorPage";
-import { PLANENROLL } from "@/lib/externalLinks";
+import { PLANENROLL, SUNFIRE_PLAN_NOTE } from "@/lib/externalLinks";
 import { absoluteUrl, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -35,7 +35,7 @@ export default function Page() {
       >
         <PremiumDisclosure>
           C-SNP availability and eligibility vary by county, qualifying condition, carrier appointment, plan rules,
-          network, and enrollment period. This page is educational and does not recommend a plan.
+          network, and enrollment period. This page is educational and does not recommend a plan. {SUNFIRE_PLAN_NOTE}
         </PremiumDisclosure>
       </PremiumInteriorHero>
 
