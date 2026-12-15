@@ -34,6 +34,9 @@ const statePageSlugs: Record<(typeof licensedStateNames)[number], string> = {
   Michigan: "michigan-medicare-help",
   Louisiana: "louisiana-medicare-help",
   Wisconsin: "wisconsin-medicare-help",
+  Kentucky: "kentucky-medicare-help",
+  Virginia: "virginia-medicare-help",
+  Nebraska: "nebraska-medicare-help",
 };
 
 const stateSearchIntents = states.map((state) => ({

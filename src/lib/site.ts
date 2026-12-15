@@ -37,6 +37,9 @@ export const licensedStateNames = [
   "Michigan",
   "Louisiana",
   "Wisconsin",
+  "Kentucky",
+  "Virginia",
+  "Nebraska",
 ] as const;
 
 export const serviceAreaStatement =
@@ -226,6 +229,9 @@ const CORE_KNOWS_ABOUT = [
   "Michigan Health Insurance",
   "Louisiana Health Insurance",
   "Wisconsin Health Insurance",
+  "Kentucky Health Insurance",
+  "Virginia Health Insurance",
+  "Nebraska Health Insurance",
   "Health Insurance Compliance",
 ];
 

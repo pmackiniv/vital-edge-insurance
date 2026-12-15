@@ -351,6 +351,81 @@ export const stateAuthorityDrafts: StateAuthorityDraft[] = [
         "It can. Medicare Advantage networks in the Upper Peninsula are generally smaller and facilities are further apart than in southeastern Michigan. Original Medicare with a Medigap policy is sometimes a better practical fit where networks are limited. The right answer depends on your county, providers, and budget.",
     },
   },
+  {
+    slugBase: "kentucky",
+    stateName: "Kentucky",
+    license: {
+      number: "DOI-1500072",
+      lineOfAuthority: "Health",
+      verifiedOn: "2026-12-11",
+      expiresOn: "2029-02-28",
+    },
+    doiName: "Kentucky Department of Insurance",
+    doiShortName: "Kentucky Department of Insurance",
+    doiConsumerUrl: "https://insurance.ky.gov",
+    countyNoun: "county",
+    countyPlural: "counties",
+    countyCount: 120,
+    geographyNote:
+      "Kentucky has 120 counties, more than any state except Texas and Georgia, and many of them are small and rural, so plan availability can change noticeably from one county to the next.",
+    marketNote:
+      "Kentucky's Medicare market splits between the Louisville, Lexington, and Northern Kentucky metros and the rest of the state. In much of Appalachian eastern Kentucky and the rural west, hospital and specialist access is thinner, and the practical question is often how far you will travel for in-network care rather than which plan has the longest feature list.",
+    stateSpecificFaq: {
+      question: "My doctors are in Cincinnati or Indiana. Does that change my Kentucky Medicare options?",
+      answer:
+        "It can. Northern Kentucky residents often use providers across the river in Cincinnati, and residents near Louisville or Evansville may cross into Indiana. Medicare Advantage networks are built around your county of residence, and out-of-state providers may or may not participate. Check your actual doctors and hospitals against a plan's network before you rely on it.",
+    },
+  },
+  {
+    slugBase: "virginia",
+    stateName: "Virginia",
+    license: {
+      number: "1635820",
+      lineOfAuthority: "Health",
+      verifiedOn: "2026-12-11",
+      expiresOn: "2029-02-28",
+    },
+    doiName: "Virginia State Corporation Commission, Bureau of Insurance",
+    doiShortName: "Virginia Bureau of Insurance",
+    doiConsumerUrl: "https://www.scc.virginia.gov",
+    countyNoun: "county",
+    countyPlural: "counties",
+    countyCount: 95,
+    geographyNote:
+      "Virginia has 95 counties, plus 38 independent cities that sit outside any county. Both function as the local unit for Medicare plan availability, so your city or county of residence is what a plan review starts from.",
+    marketNote:
+      "Northern Virginia, Richmond, and Hampton Roads are separate healthcare markets with different hospital systems, and many Northern Virginia residents use providers in Washington, DC, or Maryland. The rural southwest and Southside counties have fewer facilities and longer travel distances, which makes network checks more than a formality there.",
+    stateSpecificFaq: {
+      question: "I live in an independent city in Virginia, not a county. What should I enter for plan availability?",
+      answer:
+        "Use your independent city. In Virginia, independent cities are county-equivalent, and Medicare plan availability, provider networks, and eligibility are set by that city just as they would be by a county. When a plan finder or form asks for your county, your independent city is the correct answer.",
+    },
+  },
+  {
+    slugBase: "nebraska",
+    stateName: "Nebraska",
+    license: {
+      number: "21729046",
+      lineOfAuthority: "Accident and Health",
+      verifiedOn: "2026-12-11",
+      expiresOn: "2029-02-28",
+    },
+    doiName: "Nebraska Department of Insurance",
+    doiShortName: "Nebraska Department of Insurance",
+    doiConsumerUrl: "https://doi.nebraska.gov",
+    countyNoun: "county",
+    countyPlural: "counties",
+    countyCount: 93,
+    geographyNote:
+      "Nebraska has 93 counties, and most of the state's population is concentrated in the Omaha and Lincoln metro areas in the east, with wide, sparsely populated counties to the west.",
+    marketNote:
+      "Outside the eastern metros, Nebraska care runs through regional hubs and critical access hospitals, and specialist care can mean a long drive or a trip into Omaha or Lincoln. For western Nebraska residents, how a plan handles distance and travel is often the deciding factor, ahead of premium differences.",
+    stateSpecificFaq: {
+      question: "I live in western Nebraska and my specialists are far away. How should I compare plans?",
+      answer:
+        "Start with the providers you actually use and how far you already travel. Medicare Advantage plans are network-based and set by county, and networks outside the eastern metros can be limited. Original Medicare with a Medigap policy is generally accepted by any provider that takes Medicare, which can matter where networks are thin. Compare both paths against your real travel pattern before deciding.",
+    },
+  },
 ];
 
 const medicareDisclosure =
