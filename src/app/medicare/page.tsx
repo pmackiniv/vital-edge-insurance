@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/Container";
 import { LeadCtaSection } from "@/components/LeadCtaSection";
 import { PremiumDisclosure, PremiumInteriorHero } from "@/components/PremiumInteriorPage";
-import { PLANENROLL } from "@/lib/externalLinks";
+import { PLANENROLL, SUNFIRE_PLAN_NOTE } from "@/lib/externalLinks";
 import { absoluteUrl, serviceAreaStatement, site } from "@/lib/site";
 import { StructuredData } from "@/components/StructuredData";
 
@@ -153,7 +153,7 @@ export default function Page() {
         <PremiumDisclosure>
           We do not offer every plan available in your area. We represent many organizations which offer several
           products in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your
-          options.
+          options. {SUNFIRE_PLAN_NOTE}
         </PremiumDisclosure>
       </PremiumInteriorHero>
 
