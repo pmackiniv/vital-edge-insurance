@@ -40,7 +40,7 @@ export const licensedStateNames = [
 ] as const;
 
 export const serviceAreaStatement =
-  "Headquartered in Florida. Serving clients across 13 licensed states and growing.";
+  "Headquartered in Florida. Serving clients across 17 licensed states and growing.";
 
 function normalizePublicSiteUrl(value?: string) {
   if (!value || !value.startsWith("http")) return "";
@@ -243,7 +243,7 @@ export function insuranceAgencyJsonLd() {
     telephone: site.phoneE164,
     email: site.email,
     description:
-      "Vital Edge Insurance is operated by Patrick Mackin IV, an independent licensed Florida health insurance broker (NPN 21729046, FL License #G275791) offering Medicare Advantage, Medigap, Part D, ancillary coverage, and small group guidance across Florida and 12 additional licensed states.",
+      "Vital Edge Insurance is operated by Patrick Mackin IV, an independent licensed Florida health insurance broker (NPN 21729046, FL License #G275791) offering Medicare Advantage, Medigap, Part D, ancillary coverage, and small group guidance across Florida and 16 additional licensed states.",
     areaServed: site.serviceAreas.map((name) => ({ "@type": "AdministrativeArea", name })),
     sameAs: site.sameAs,
     logo: absoluteUrl(site.logoPath),

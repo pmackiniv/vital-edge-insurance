@@ -78,7 +78,7 @@ const strategicPages: ResourcePage[] = [
     slug: "medicare-101",
     eyebrow: "Medicare 101",
     title: "Medicare 101 Education",
-    metaTitle: "Medicare 101 Education Across 12 States | Vital Edge Insurance",
+    metaTitle: "Medicare 101 Education Across 17 States | Vital Edge Insurance",
     description:
       "Plain-language Medicare 101 education from Vital Edge Insurance covering Original Medicare, Medicare Advantage, Medigap, Part D, enrollment timing, networks, prescriptions, and pharmacies.",
     heroSubtitle:
@@ -90,7 +90,7 @@ const strategicPages: ResourcePage[] = [
     secondaryCtaLabel: "Turning 65 Timeline",
     secondaryCtaHref: "/turning-65-medicare",
     serviceType: "Medicare education",
-    areaServed: "Florida headquarters and 12-state approved service footprint",
+    areaServed: "Florida headquarters and 17-state approved service footprint",
     cards: [
       {
         title: "Original Medicare",
@@ -564,7 +564,7 @@ const strategicPages: ResourcePage[] = [
     secondaryCtaLabel: "Medicare 101",
     secondaryCtaHref: "/medicare-101",
     serviceType: "Medicare appointment documentation",
-    areaServed: "Florida headquarters and 12-state approved service footprint",
+    areaServed: "Florida headquarters and 17-state approved service footprint",
     cards: [
       {
         title: "You choose the topics",
@@ -789,7 +789,7 @@ const wisconsinPage: ResourcePage = {
     {
       title: "About your licensed broker",
       paragraphs: [
-        "Patrick Mackin IV is an independent licensed Medicare broker (National Producer Number 21729046, Florida Resident License #G275791) serving clients across 13 licensed states including Wisconsin. Producer records can be verified through the Wisconsin Office of the Commissioner of Insurance linked below.",
+        "Patrick Mackin IV is an independent licensed Medicare broker (National Producer Number 21729046, Florida Resident License #G275791) serving clients across 17 licensed states including Wisconsin. Producer records can be verified through the Wisconsin Office of the Commissioner of Insurance linked below.",
       ],
     },
     {
@@ -816,7 +816,7 @@ const wisconsinPage: ResourcePage = {
     {
       question: "Is Vital Edge Insurance licensed to help Wisconsin residents?",
       answer:
-        "Yes. Patrick Mackin IV (NPN 21729046) serves Medicare clients across 13 licensed states including Wisconsin. You can verify producer licensing through the Wisconsin Office of the Commissioner of Insurance at oci.wi.gov.",
+        "Yes. Patrick Mackin IV (NPN 21729046) serves Medicare clients across 17 licensed states including Wisconsin. You can verify producer licensing through the Wisconsin Office of the Commissioner of Insurance at oci.wi.gov.",
     },
     {
       question: "Where can Wisconsin residents get free unbiased Medicare counseling?",
@@ -967,7 +967,7 @@ const localPages: ResourcePage[] = [
   ["jacksonville", "Jacksonville", "Jacksonville Medicare Help", "Local Medicare guidance based in Jacksonville with attention to doctors, hospitals, pharmacies, prescriptions, and appointment-based reviews."],
   ["duval-county", "Duval County", "Duval County Medicare Help", "Duval County Medicare education for provider network review, pharmacy access, prescriptions, and coverage timing."],
   ["st-johns-county", "St. Johns County", "St. Johns County Medicare Help", "St. Johns County Medicare guidance for families reviewing doctors, pharmacies, prescriptions, and county-specific availability."],
-  ["mandarin", "Mandarin", "Mandarin Medicare Help", "Mandarin-area Medicare education from a Florida-headquartered licensed agent serving clients across 13 states and growing."],
+  ["mandarin", "Mandarin", "Mandarin Medicare Help", "Mandarin-area Medicare education from a Florida-headquartered licensed agent serving clients across 17 states and growing."],
   ["ponte-vedra", "Ponte Vedra", "Ponte Vedra Medicare Help", "Ponte Vedra Medicare education for provider access, prescription review, pharmacy preferences, and timing questions."],
   ["nocatee", "Nocatee", "Nocatee Medicare Help", "Nocatee Medicare guidance for people approaching 65, still working, or helping a family member compare coverage paths."],
 ].map(([slugBase, areaName, title, subtitle]) => ({
