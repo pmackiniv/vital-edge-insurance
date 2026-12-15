@@ -13,7 +13,7 @@ import { absoluteUrl, serviceAreaStatement, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Vital Edge Insurance",
   description:
-    `Vital Edge Insurance is headquartered in Florida and serves clients across 17 states and growing with independent guidance for ACA, Medicare, ancillary, and small business health insurance.`,
+    `Vital Edge Insurance is headquartered in Florida and serves clients nationwide, with independent guidance for Medicare and the ancillary coverage that supports it, from dental and vision to hospital, cancer, and accident protection.`,
   alternates: {
     canonical: absoluteUrl("/about"),
   },
