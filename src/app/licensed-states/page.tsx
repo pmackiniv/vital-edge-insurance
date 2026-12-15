@@ -85,7 +85,7 @@ export default function Page() {
     <>
       <PremiumInteriorHero
         eyebrow="Licensed State Footprint"
-        title="Headquartered in Florida. Serving clients nationwide, and growing."
+        title="Headquartered in Florida. Serving you nationwide, and growing."
         subtitle={`${serviceAreaStatement} Every plan-specific review still starts with state, county, ZIP code, eligibility, and carrier-appointment checks.`}
         actions={[
           { label: "Request a Call", href: "/contact?topic=licensed-states", kind: "primary" },
