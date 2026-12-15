@@ -8,7 +8,7 @@ import {
   PremiumInteriorHero,
 } from "@/components/PremiumInteriorPage";
 import { SeoFaq } from "@/components/SeoFaq";
-import { PLANENROLL } from "@/lib/externalLinks";
+import { PLANENROLL, SUNFIRE_PLAN_NOTE } from "@/lib/externalLinks";
 import { site } from "@/lib/site";
 
 export default function Page() {
@@ -26,7 +26,7 @@ export default function Page() {
       >
         <PremiumDisclosure>
           Plan availability, eligibility, benefits, provider networks, pharmacy networks, and enrollment periods vary by
-          county and carrier. Plan-specific Medicare discussions require proper scope and licensed-agent follow-up.
+          county and carrier. Plan-specific Medicare discussions require proper scope and licensed-agent follow-up. {SUNFIRE_PLAN_NOTE}
         </PremiumDisclosure>
       </PremiumInteriorHero>
 
