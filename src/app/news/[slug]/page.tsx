@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Container } from "@/components/Container";
 import { PremiumDisclosure, PremiumInteriorHero } from "@/components/PremiumInteriorPage";
 import { StructuredData } from "@/components/StructuredData";
-import { externalLinkProps, PLANENROLL } from "@/lib/externalLinks";
+import { externalLinkProps, PLANENROLL, SUNFIRE_PLAN_NOTE } from "@/lib/externalLinks";
 import {
   getMedicareNewsArticle,
   LOOKUP_FALLBACK_LINE,
@@ -223,6 +223,7 @@ export default async function MedicareNewsDetailPage({ params }: Props) {
                   🔗 Self-enroll lookup: {PLANENROLL}
                 </a>
               </div>
+              <p className="text-sm text-white/85">{SUNFIRE_PLAN_NOTE}</p>
               <div>
                 <a
                   href={MEDICARE_REVIEW_BOOKING_URL}
