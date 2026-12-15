@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Container } from "@/components/Container";
 import { PremiumDisclosure, PremiumInteriorHero } from "@/components/PremiumInteriorPage";
-import { PLANENROLL } from "@/lib/externalLinks";
+import { PLANENROLL, SUNFIRE_PLAN_NOTE } from "@/lib/externalLinks";
 import {
   AUTOMATED_CONTACT_CONSENT_TEXT,
   AUTOMATED_CONTACT_CONSENT_VERSION,
@@ -113,7 +113,7 @@ export default function MedicareAdvantageRequestPage() {
           { label: `Call ${site.phoneDisplay}`, href: `tel:${site.phoneE164}`, kind: "light" },
         ]}
       >
-        <PremiumDisclosure>{GENERAL_TPMO_DISCLAIMER}</PremiumDisclosure>
+        <PremiumDisclosure>{GENERAL_TPMO_DISCLAIMER} {SUNFIRE_PLAN_NOTE}</PremiumDisclosure>
       </PremiumInteriorHero>
 
     <Container className="py-12">
