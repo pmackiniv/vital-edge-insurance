@@ -2,6 +2,7 @@ import { GOOGLE_BUSINESS_PROFILE_REVIEW_PATH } from "@/lib/googleBusinessProfile
 
 export const PLANENROLL = "https://www.sunfirematrix.com/app/consumer/medicareadvocates/21729046/";
 export const UHONE_ANCILLARY = "https://shop.uhone.com/en/quote/census?brokerid=AA5620604";
+export const SUNFIRE_PLAN_NOTE = "Not every plan available in your area is shown in the online link.";
 export const ALLSTATE_HEALTH_SOLUTIONS =
   "https://customer.enroll.natgenhealth.com/quick-quote/?agent=CfDJ8HnG7iviitJBoT9st8R33ESm5X5ekuFHv5hLVs3I3rgo71CFdsJF37isVuSOTAoOmq_6VvG47Ekq0T-fpVQYH1tjdw&product=all-products";
 export const ALLSTATE_HEALTH_SOLUTIONS_DVH =
