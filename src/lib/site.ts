@@ -61,8 +61,8 @@ export const site = {
   siteUrl: normalizePublicSiteUrl(process.env.NEXT_PUBLIC_SITE_URL) || PRODUCTION_SITE_URL,
   npn: "21729046",
   floridaLicense: "G275791",
-  phoneDisplay: "(352) 214-8879",
-  phoneE164: "+13522148879",
+  phoneDisplay: "(352) 966-2757",
+  phoneE164: "+13529662757",
   email: "pmackiniv27@icloud.com",
   address: {
     addressLocality: "Jacksonville",
