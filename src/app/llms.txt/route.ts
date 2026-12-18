@@ -76,7 +76,7 @@ ${PATRICK_POSITIONING_LINE}
 - National Producer Number (NPN): ${site.npn}
 - Florida DFS License: #${site.floridaLicense} (Class 0215, Life, Health & Variable Contracts Insurance Agent)
 - Public Florida License Verification: ${FL_DFS_VERIFY_URL}
-- Service Area Base: Jacksonville, Duval County, Florida (Service-Area Business; serving 17 licensed states)
+- Service Area Base: Jacksonville, Duval County, Florida (Service-Area Business; serving clients nationwide)
 - Direct Phone / Text: ${site.phoneDisplay}
 - Appointment Booking: ${MEDICARE_REVIEW_BOOKING_URL}
 - Legal & Privacy: ${absoluteUrl("/terms")} | ${absoluteUrl("/privacy")}
