@@ -22,9 +22,7 @@ function ContactForm() {
   const searchParams = useSearchParams();
   const topicParam = (searchParams.get("topic")?.trim() || "").toLowerCase();
   const topicMap: Record<string, string> = {
-    aca: "ACA",
     medicare: "Medicare",
-    ichra: "ICHRA",
     "life-insurance": "Life Insurance",
     "final-expense": "Final Expense",
     "term-life": "Term Life",
@@ -104,9 +102,9 @@ function ContactForm() {
 
     const leadCategory = /medicare/i.test(topic)
       ? "Medicare consumer review"
-      : /ichra|group|employer/i.test(topic)
+      : /group|employer/i.test(topic)
         ? "Employer/private options"
-        : "ACA/private health";
+        : "General inquiry";
     const tracking = buildClientLeadTracking(window.location.pathname, leadCategory);
     const enrichedMessage = [
       message,
