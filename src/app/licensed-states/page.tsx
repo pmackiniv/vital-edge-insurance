@@ -56,9 +56,9 @@ const faqs = [
       "The website provides general education. Plan-specific Medicare guidance requires licensed follow-up with Patrick Mackin IV and the required Medicare disclosures and scope controls.",
   },
   {
-    question: "Can Vital Edge help with ACA or health insurance before Medicare?",
+    question: "Can Vital Edge help with coverage that works alongside Medicare?",
     answer:
-      "Yes. Vital Edge provides education-first guidance for ACA Marketplace timing, subsidy basics, off-exchange questions, and related next steps where licensed and appropriate.",
+      "Yes. Vital Edge provides education-first guidance on ancillary coverage that fills Medicare's gaps, including dental, vision, hearing, hospital indemnity, and short-term medical options where licensed and appropriate.",
   },
   {
     question: "Does being licensed in a state mean every plan is available?",
