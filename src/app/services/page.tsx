@@ -10,7 +10,7 @@ import { absoluteUrl, serviceAreaStatement, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Education-first insurance guidance for Medicare, ACA Marketplace, ancillary coverage, ICHRA, and small group coverage across Vital Edge's approved service footprint.",
+    "Education-first insurance guidance for Medicare, ancillary coverage, and small group coverage across Vital Edge's approved service footprint.",
   alternates: {
     canonical: absoluteUrl("/services"),
   },
@@ -22,7 +22,7 @@ export default function Page() {
       <PremiumInteriorHero
         eyebrow="Services"
         title="Education-First Insurance Guidance"
-        subtitle="Clear guidance for individuals, families, and small businesses across Medicare, ACA, ancillary coverage, ICHRA, and group benefits."
+        subtitle="Clear guidance for individuals, families, and small businesses across Medicare, ancillary coverage, and group benefits."
         actions={[
           { label: "Request Guidance", href: "/contact", kind: "primary" },
           { label: "Start My Review", href: "/enroll", kind: "gold" },
@@ -40,7 +40,7 @@ export default function Page() {
           <div className="rounded-3xl border border-[var(--ve-teal)]/10 bg-white p-6 font-sans text-sm text-slate-700 shadow-[0_22px_70px_rgba(15,23,42,0.08)]">
             <div className="text-xs font-extrabold uppercase tracking-[0.14em] text-[var(--ve-teal)]">Answer</div>
             <p className="mt-3 leading-7">
-              Vital Edge Insurance provides education-first guidance across ACA Marketplace, Medicare education, ICHRA,
+              Vital Edge Insurance provides education-first guidance across Medicare education,
               ancillary coverage, and small group coverage. {serviceAreaStatement} We outline next steps and connect you with a licensed agent for
               plan-specific decisions. Call or text {site.phoneDisplay} or use chat for a quick next step.
             </p>
@@ -98,8 +98,8 @@ export default function Page() {
           <div className="grid gap-4 md:grid-cols-3">
             {[
               {
-                title: "Individual & family coverage",
-                body: "Support navigating ACA Marketplace enrollment windows, eligibility questions, and documentation.",
+                title: "Ancillary coverage",
+                body: "Dental, vision, hearing, hospital indemnity, and cancer coverage that fills the gaps Medicare leaves behind.",
               },
               {
                 title: "Medicare education",
@@ -110,12 +110,12 @@ export default function Page() {
                 body: "Employer coverage education, renewal reviews, and employee communication planning.",
               },
               {
-                title: "ICHRA insights",
-                body: "Help understanding employer stipend structures and how individual coverage works alongside them.",
+                title: "Short-term medical",
+                body: "Bridge coverage options from Allstate and UnitedHealthcare for gaps between major medical plans.",
               },
               {
-                title: "Off-exchange options",
-                body: "Overview of alternatives when Marketplace enrollment is not a fit.",
+                title: "Life & final expense",
+                body: "Term life and final expense options for family protection and end-of-life costs.",
               },
               {
                 title: "Local area guidance",
@@ -179,9 +179,9 @@ export default function Page() {
           <SeoFaq
             items={[
               {
-                question: "Do you handle Medicare, ACA, and small group guidance?",
+                question: "Do you handle Medicare and small group guidance?",
                 answer:
-                  "Yes. We provide education across Medicare, ACA Marketplace, off-exchange coverage, ICHRA, and small group benefits.",
+                  "Yes. We provide education across Medicare, ancillary coverage, and small group benefits.",
               },
               {
                 question: "How do you handle plan-specific guidance?",
