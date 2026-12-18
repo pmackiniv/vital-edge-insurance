@@ -140,7 +140,7 @@ export default function Page() {
                   UnitedHealthcare Golden Rule (Dental, Vision, Hearing &amp; Hospital Indemnity)
                 </h3>
                 <p className="mt-3 font-sans text-sm leading-6 text-slate-700">
-                  Explore UnitedHealthOne / Golden Rule supplemental options across all 13 licensed states, including
+                  Explore UnitedHealthOne / Golden Rule supplemental options nationwide, including
                   standalone Dental, Vision, and Hearing plans and fixed-benefit Hospital Indemnity coverage.
                 </p>
                 <div className="mt-5 flex flex-wrap gap-3">
