@@ -57,7 +57,7 @@ export default function TermsPage() {
                 .
               </p>
               <p className="mt-3">
-                Licensed states ({licensedStateNames.length}): {licensedStateNames.join(", ")}.
+                Licensed states: {licensedStateNames.join(", ")}.
               </p>
             </PremiumCard>
 
