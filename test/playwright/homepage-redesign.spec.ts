@@ -6,7 +6,7 @@ test("homepage keeps call, ancillary, resources and comparison paths", async ({ 
   await expect(page.getByRole("heading", { name: "Find Medicare that fits you." })).toBeVisible();
   await expect(page.getByRole("img", { name: "Vital Edge Insurance", exact: true })).toBeVisible();
   await expect(page.getByRole("img", { name: "Patrick Mackin IV", exact: true })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Call Patrick", exact: true })).toHaveAttribute("href", "tel:+13522148879");
+  await expect(page.getByRole("link", { name: "Call Patrick", exact: true })).toHaveAttribute("href", "tel:+13529662757");
   const nav = page.getByRole("navigation", { name: "Main navigation" });
   await expect(nav.getByRole("link", { name: "Dental, Vision & More" })).toHaveAttribute("href", "/ancillary");
   await expect(nav.getByRole("link", { name: "Resources", exact: true })).toHaveAttribute("href", "/resources");
