@@ -152,7 +152,7 @@ You don’t have to request every page; the homepage, /about, /aca, /medicare, a
    - Choose **category:** e.g. “Insurance agency” or “Health insurance agency.”
    - Enter **location.** If you serve clients at an address in Jacksonville, add it; otherwise you can choose “I deliver goods and services to my customers” (service area only).
    - Add your **service area:** e.g. Jacksonville, Duval County, St. Johns County, Miami-Dade County.
-   - Add **phone:** (352) 214-8879.
+   - Add **phone:** (352) 966-2757.
    - Add **website:** your live site URL (e.g. vital-edge-insurance.vercel.app or your custom domain).
    - Complete verification (postcard to address is common).
 
@@ -163,7 +163,7 @@ Once claimed, in the Business Profile dashboard (or via the “Edit profile” o
 1. **Business name:** Vital Edge Insurance  
 2. **Primary category:** Insurance agency / Health insurance agency  
 3. **Address** (if you have a physical location) or **Service areas:** Jacksonville, Duval County, St. Johns County, Miami-Dade County, FL  
-4. **Phone:** (352) 214-8879  
+4. **Phone:** (352) 966-2757  
 5. **Website:** Your live URL  
 6. **Hours:** Your real business hours (or “By appointment”)  
 7. **Short description (750 chars):** Use a sentence that includes:
