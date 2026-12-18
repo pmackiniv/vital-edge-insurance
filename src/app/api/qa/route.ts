@@ -13,24 +13,6 @@ const responses = [
       "We can share general Medicare education and help you connect with a licensed agent. For plan-specific Medicare discussions, we’ll guide you to a phone call. Please share your ZIP code in the chat so we can provide required plan-availability and disclaimer context.",
   },
   {
-    match: (q: string) => q.includes("aca") || q.includes("marketplace"),
-    topic: "aca",
-    answer:
-      "We provide education-first guidance on ACA Marketplace timing, eligibility, and what to prepare. If you want a follow-up, we can text or email you.",
-  },
-  {
-    match: (q: string) => q.includes("ichra"),
-    topic: "ichra",
-    answer:
-      "ICHRA questions are welcome. We can explain how allowances, timelines, and employee steps work, and follow up by text or email.",
-  },
-  {
-    match: (q: string) => q.includes("off-exchange") || q.includes("off exchange"),
-    topic: "off-exchange",
-    answer:
-      "Off-exchange coverage is education-only here. We can help clarify timing and documentation and follow up by text or email.",
-  },
-  {
     match: (q: string) => q.includes("small group") || q.includes("group benefits") || q.includes("group"),
     topic: "group",
     answer:
@@ -53,7 +35,7 @@ export async function POST(request: Request) {
   const topic = match?.topic || "general";
   const answer =
     match?.answer ||
-    "I can help with navigation and general education. Tell me what topic you need help with: Medicare, ACA Marketplace, ICHRA, off-exchange, or small group.";
+    "I can help with navigation and general education. Tell me what topic you need help with: Medicare, Medigap, ancillary coverage, or small group.";
 
   const resources = resourcesForTopic(topic === "group" ? "group" : topic);
 
