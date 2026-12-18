@@ -143,11 +143,9 @@ export function LeadModal({ isOpen, onClose }: { isOpen: boolean; onClose: () =>
       const selectedTopic = selectedOfferings.length ? selectedOfferings.join(", ") : "General inquiry";
       const leadCategory = /medicare/i.test(selectedTopic)
         ? "Medicare consumer review"
-        : /aca|health/i.test(selectedTopic)
-          ? "ACA/private health"
-          : /group|employer/i.test(selectedTopic)
-            ? "Employer/private options"
-            : "ACA/private health";
+        : /group|employer/i.test(selectedTopic)
+          ? "Employer/private options"
+          : "General inquiry";
       const tracking = buildClientLeadTracking(window.location.pathname, leadCategory);
       const messageWithName = [
         nameLine,
