@@ -133,7 +133,7 @@ export default async function ResourcesPage() {
         subtitle={`Clear primers, checklists, and step-by-step guidance for clients seeking neutral explanations and next steps. ${serviceAreaStatement}`}
         actions={[
           { label: "Medicare Guidance", href: "/medicare", kind: "primary" },
-          { label: "ACA Marketplace", href: "/aca", kind: "gold" },
+          { label: "Ancillary Coverage", href: "/ancillary", kind: "gold" },
           { label: "Request a Call", href: "/contact", kind: "light" },
         ]}
       >
@@ -146,9 +146,7 @@ export default async function ResourcesPage() {
     <Container className="py-12">
       <div className="flex flex-wrap gap-3 text-sm">
         <Link className="font-bold text-[var(--ve-teal)] underline underline-offset-4" href="/medicare">Medicare guidance</Link>
-        <Link className="font-bold text-[var(--ve-teal)] underline underline-offset-4" href="/aca">ACA Marketplace</Link>
-        <Link className="font-bold text-[var(--ve-teal)] underline underline-offset-4" href="/ichra">ICHRA</Link>
-        <Link className="font-bold text-[var(--ve-teal)] underline underline-offset-4" href="/off-exchange">Off-exchange</Link>
+        <Link className="font-bold text-[var(--ve-teal)] underline underline-offset-4" href="/ancillary">Ancillary coverage</Link>
         <Link className="font-bold text-[var(--ve-teal)] underline underline-offset-4" href="/small-group">Small group</Link>
       </div>
 
