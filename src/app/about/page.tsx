@@ -80,9 +80,8 @@ export default function Page() {
               <PremiumLinkGrid
                 links={[
                   { label: "Services", href: "/services" },
-                  { label: "ACA", href: "/aca" },
                   { label: "Medicare", href: "/medicare" },
-                  { label: "ICHRA", href: "/ichra" },
+                  { label: "Ancillary", href: "/ancillary" },
                   { label: "Contact", href: "/contact" },
                 ]}
               />
