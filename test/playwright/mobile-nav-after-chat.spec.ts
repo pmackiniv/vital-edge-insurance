@@ -4,7 +4,7 @@ import { ALLSTATE_HEALTH_SOLUTIONS, UHONE_ANCILLARY } from "../../src/lib/extern
 test("mobile navigation remains usable after chat open/send/close flow", async ({ page }) => {
   test.skip((page.viewportSize()?.width ?? 0) >= 1024, "Mobile and tablet navigation only");
 
-  await page.goto("/aca");
+  await page.goto("/medicare");
 
   await page.getByRole("button", { name: "Open Vital Guide" }).click();
   await expect(page.getByRole("button", { name: "Close Vital Guide", exact: true })).toBeVisible();
@@ -38,11 +38,11 @@ test("mobile navigation remains usable after chat open/send/close flow", async (
 test("desktop parent links and submenu controls have separate actions", async ({ page }) => {
   test.skip((page.viewportSize()?.width ?? 0) < 1024, "Desktop navigation only");
 
-  await page.goto("/aca");
+  await page.goto("/medicare");
   await page.getByRole("link", { name: "Medicare", exact: true }).click();
   await expect(page).toHaveURL(/\/medicare$/);
 
-  await page.goto("/aca");
+  await page.goto("/medicare");
   await page.getByRole("button", { name: "Open Resources menu" }).click();
   await expect(page.getByRole("link", { name: "Resource Hub", exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Resource Hub", exact: true }).click();
@@ -50,7 +50,7 @@ test("desktop parent links and submenu controls have separate actions", async ({
 });
 
 test("Vital Guide conversation surface stays readable and bounded", async ({ page }) => {
-  await page.goto("/aca");
+  await page.goto("/medicare");
   await page.getByRole("button", { name: "Open Vital Guide" }).click();
 
   const dialog = page.getByRole("dialog", { name: "Vital Guide" });
