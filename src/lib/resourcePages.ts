@@ -922,6 +922,7 @@ const statePages: ResourcePage[] = [
   ["ohio", "Ohio", "Ohio Medicare education for people comparing Original Medicare, Medicare Advantage, Medigap, and Part D basics."],
   ["michigan", "Michigan", "Michigan Medicare guidance focused on provider networks, prescriptions, enrollment timing, and county-level variation."],
   ["louisiana", "Louisiana", "Louisiana Medicare education for people who want clear next steps before plan-specific conversations."],
+  ["iowa", "Iowa", "Iowa Medicare education for residents reviewing enrollment timing, provider networks, prescriptions, pharmacies, and county-level plan availability."],
 ]
   // A state with a verified license record publishes a full authority page
   // instead, so drop its templated twin here to avoid a duplicate slug.
