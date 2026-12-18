@@ -10,9 +10,9 @@ Prepare a few essentials to make your first conversation quick and productive.
 
 ## Helpful documents
 
-1. Recent income information (pay stubs or tax filings) for ACA Marketplace questions.
+1. Recent income information (pay stubs or tax filings) for Medicare Savings Program or Extra Help questions.
 2. Medicare or prescription details, if applicable.
-3. Employer benefit summaries for small group or ICHRA discussions.
+3. Employer benefit summaries for small group discussions.
 
 ## Questions to ask
 
