@@ -192,7 +192,7 @@ export function AIChatPanel({ onPatrickHandoffNeeded, displayMode = "page" }: AI
         <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs text-amber-800">
           {chatUnavailable
             ? "Live AI answers are unavailable. The booking, plan finder, and guide links below are still available."
-            : "Your message could not be completed. Please use the links below or call/text (352) 214-8879."}
+            : "Your message could not be completed. Please use the links below or call/text (352) 966-2757."}
         </div>
       ) : null}
 
