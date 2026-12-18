@@ -11,7 +11,6 @@ const routes = [
   "duval-county",
   "enroll",
   "family-help",
-  "ichra",
   "licensed-states",
   "medicare",
   "medicare/medicare-advantage-request",
