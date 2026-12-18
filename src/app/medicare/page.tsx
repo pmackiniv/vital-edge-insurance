@@ -10,7 +10,7 @@ import { StructuredData } from "@/components/StructuredData";
 export const metadata: Metadata = {
   title: "Medicare Guidance Nationwide | Vital Edge Insurance",
   description:
-    "Vital Edge Insurance provides Medicare education on Original Medicare, Medicare Advantage, Medigap, Part D, and SNP pathways. Headquartered in Florida and serving clients across 17 licensed states and growing.",
+    "Vital Edge Insurance provides Medicare education on Original Medicare, Medicare Advantage, Medigap, Part D, and SNP pathways. Headquartered in Florida and serving clients nationwide.",
   alternates: {
     canonical: absoluteUrl("/medicare"),
   },
@@ -163,8 +163,7 @@ export default function Page() {
           <h2 className="font-display text-3xl font-bold tracking-normal text-[var(--ve-teal)]">Medicare in Florida and Across the Country</h2>
           <div className="mt-4 space-y-3 font-sans text-sm leading-7 text-slate-700">
             <p>
-              Vital Edge is headquartered in Florida and serves clients across 17 licensed states (AZ, FL, GA, IA, KY, LA, MI,
-              NE, NC, OH, PA, SC, TN, TX, VA, WA, and WI). Medicare generally
+              Vital Edge is headquartered in Florida and serves clients nationwide. Medicare generally
               starts with Part A and Part B, known as Original Medicare. Medicare.gov explains that Original Medicare
               lets you use any doctor or hospital that takes Medicare, anywhere in the United States.
             </p>
