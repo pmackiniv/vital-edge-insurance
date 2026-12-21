@@ -35,6 +35,7 @@ export function classifyChatProviderError(error: unknown): ChatUnavailableReason
     message.includes("no credits remaining") ||
     message.includes("exceeded your current quota") ||
     message.includes("billing") ||
+    message.includes("resource_exhausted") ||
     message.includes("quota")
   ) {
     return "BILLING";
@@ -42,6 +43,8 @@ export function classifyChatProviderError(error: unknown): ChatUnavailableReason
 
   if (
     message.includes("invalid_api_key") ||
+    message.includes("api_key_invalid") ||
+    message.includes("api key not valid") ||
     message.includes("incorrect api key") ||
     message.includes("unauthorized") ||
     message.includes("authentication") ||
