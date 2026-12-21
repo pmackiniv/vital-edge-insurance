@@ -14,7 +14,7 @@ import {
 export function Footer() {
   const linkProps = externalLinkProps();
   return (
-    <footer className="border-t border-white/10 bg-[var(--ve-text)] text-white">
+    <footer className="border-t border-white/10 bg-[var(--ve-text)] pb-44 text-white sm:pb-24">
       <Container>
         <div className="grid gap-8 py-12 md:grid-cols-3">
           <div>

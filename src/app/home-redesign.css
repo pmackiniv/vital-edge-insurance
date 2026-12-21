@@ -15,3 +15,14 @@
 .ve-home a.button.hero-cta { color: #202d24; }
 .ve-home dialog { margin: auto; }
 .ve-home .local-answer{background:var(--white);border-bottom:1px solid #dae5dd;padding-block:52px}.ve-home .local-answer h2{max-width:24ch}.ve-home .local-answer-text{margin-top:17px;max-width:68ch;font-size:1.08rem}.ve-home .local-answer-links{margin-top:13px;max-width:68ch}.ve-home .local-answer-links a{font-weight:700}.ve-home .local-answer .buttons{margin-top:22px}.ve-home .local-answer .micro{margin-top:15px}@media(max-width:630px){.ve-home .local-answer{padding-block:37px}}
+
+/* Mobile header fix (Dec 21, 2026): at phone widths the logo plus two
+   nowrap header buttons were wider than the viewport, pushing the
+   "Get started" CTA off-screen (measured 427px in a 375px viewport).
+   Wrap the actions onto their own full-width row so both CTAs stay
+   on-screen, side by side, at least 48px tall. */
+@media (max-width: 740px) {
+  .ve-home .topbar { flex-wrap: wrap; row-gap: 10px; padding-block: 12px; }
+  .ve-home .top-actions { width: 100%; }
+  .ve-home .top-actions .button { flex: 1 1 0; min-height: 48px; white-space: normal; padding-inline: 12px; line-height: 1.2; }
+}
