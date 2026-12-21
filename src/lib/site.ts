@@ -43,7 +43,7 @@ export const licensedStateNames = [
 ] as const;
 
 export const serviceAreaStatement =
-  "Headquartered in Florida. Serving YOU nationwide.";
+  "Headquartered in Jacksonville, FL. Serving YOU nationwide.";
 
 function normalizePublicSiteUrl(value?: string) {
   if (!value || !value.startsWith("http")) return "";
@@ -69,14 +69,7 @@ export const site = {
     addressRegion: "FL",
     addressCountry: "US",
   },
-  serviceAreas: [
-    "Jacksonville, FL",
-    "Duval County, FL",
-    "St. Johns County, FL",
-    "Nocatee, FL",
-    "The Villages, FL",
-    ...licensedStateNames,
-  ],
+  serviceAreas: [...licensedStateNames],
   sameAs: [
     FL_DFS_VERIFY_URL,
     GOOGLE_BUSINESS_PROFILE_URL,
@@ -87,8 +80,8 @@ export const site = {
   logoPath: "/brand/vital-edge-logo.png",
   ogImagePath: "/og-image.svg",
   primaryCta: {
-    label: "Request a Call",
-    href: "/contact",
+    label: "Speak with a licensed agent",
+    href: "tel:+13529662757",
   },
   /**
    * Booking destination. NEXT_PUBLIC_SCHEDULE_URL still wins when set, so an
@@ -249,7 +242,7 @@ export function insuranceAgencyJsonLd() {
     telephone: site.phoneE164,
     email: site.email,
     description:
-      "Vital Edge Insurance is operated by Patrick Mackin IV, an independent licensed Florida health insurance broker (NPN 21729046, FL License #G275791) offering Medicare Advantage, Medigap, Part D, ancillary coverage, and small group guidance nationwide.",
+      "Vital Edge Insurance is operated by Patrick Mackin IV, an independent licensed health insurance broker headquartered in Jacksonville, FL (NPN 21729046, FL License #G275791) offering Medicare Advantage, Medigap, Part D, ancillary coverage, and small group guidance nationwide.",
     areaServed: site.serviceAreas.map((name) => ({ "@type": "AdministrativeArea", name })),
     sameAs: site.sameAs,
     logo: absoluteUrl(site.logoPath),
@@ -271,7 +264,7 @@ export function personJsonLd() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Patrick Mackin IV",
-    jobTitle: "Independent Licensed Florida Health Insurance Broker",
+    jobTitle: "Independent Licensed Health Insurance Broker",
     worksFor: {
       "@type": "InsuranceAgency",
       name: site.legalName,

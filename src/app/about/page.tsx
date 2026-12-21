@@ -13,14 +13,14 @@ import { absoluteUrl, serviceAreaStatement, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Vital Edge Insurance",
   description:
-    `Vital Edge Insurance is headquartered in Florida and serves clients nationwide, with independent guidance for Medicare and the ancillary coverage that supports it, from dental and vision to hospital, cancer, and accident protection.`,
+    `Vital Edge Insurance is headquartered in Jacksonville, FL and serves clients nationwide, with independent guidance for Medicare and the ancillary coverage that supports it, from dental and vision to hospital, cancer, and accident protection.`,
   alternates: {
     canonical: absoluteUrl("/about"),
   },
   openGraph: {
     title: "About Vital Edge Insurance",
     description:
-      "Licensed health insurance guidance with Florida headquarters and a 17-state approved service footprint.",
+      "Licensed health insurance guidance headquartered in Jacksonville, FL, serving clients nationwide.",
     url: absoluteUrl("/about"),
   },
 };
@@ -42,7 +42,7 @@ export default function Page() {
         title="Guidance with Integrity"
         subtitle="Independent health insurance education, privacy-safe intake, and licensed human follow-up for individuals, families, and small businesses."
         actions={[
-          { label: "Request a Call", href: "/contact", kind: "primary" },
+          { label: "Speak with a licensed agent", href: "tel:+13529662757", kind: "primary" },
           { label: "Explore Services", href: "/services", kind: "gold" },
           { label: "Connect on LinkedIn", href: LINKEDIN_PERSONAL, kind: "light", external: true },
           { label: `Call ${site.phoneDisplay}`, href: `tel:${site.phoneE164}`, kind: "light" },

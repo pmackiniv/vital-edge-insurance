@@ -114,7 +114,7 @@ export function ScheduleButton() {
         <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4 fill-current">
           <path d="M6 2a1 1 0 0 1 1 1v1h6V3a1 1 0 1 1 2 0v1h1a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1V3a1 1 0 0 1 1-1Zm10 6H4v8h12V8Z" />
         </svg>
-        Schedule time with me
+        Schedule a call
       </button>
 
       {open ? (
@@ -188,7 +188,7 @@ export function ScheduleButton() {
                   Before a plan-specific Medicare appointment, you can complete a{" "}
                   <strong>Scope of Appointment</strong>. It is a short form where{" "}
                   <em>you</em> pick the topics, and once you have, those are the only
-                  products I am permitted to bring up.
+                  products your agent is permitted to bring up.
                 </p>
                 <p className="mt-3 font-sans text-sm leading-6 text-slate-700">
                   It takes about a minute, it is free, and it does not enroll you in

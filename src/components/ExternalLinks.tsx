@@ -19,7 +19,7 @@ export function ExternalLinks() {
       <div className="space-y-2 font-sans text-sm leading-6 text-slate-700">
         <p>
           Self-enroll lookup (look for a plan that keeps your doctors and covers your prescriptions). Can&apos;t find
-          the plan you&apos;re looking for? Call me! ({site.phoneDisplay})
+          the plan you&apos;re looking for? Call us! ({site.phoneDisplay})
         </p>
         <p>
           We do not offer every plan available in your area. We represent many organizations which offer several
@@ -55,7 +55,7 @@ export function ExternalLinks() {
           {...linkProps}
           className="premium-small-button premium-small-button-light"
         >
-          Book a Call with Patrick
+          Speak with a licensed agent
         </a>
       </div>
 

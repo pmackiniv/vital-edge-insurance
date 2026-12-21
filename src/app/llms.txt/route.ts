@@ -62,7 +62,7 @@ export function GET() {
   const body = `# Vital Edge Insurance
 
 > Vital Edge Insurance is operated by Patrick Mackin IV, an independent licensed
-> Florida health insurance broker (NPN ${site.npn}, FL License #${site.floridaLicense}).
+> health insurance broker headquartered in Jacksonville, FL (NPN ${site.npn}, FL License #${site.floridaLicense}).
 > Medicare Advantage, Medicare Supplement (Medigap), Part D Prescription Drug Plans,
 > Turning 65 Enrollment, Medicare Special Enrollment Periods, and standalone
 > ancillary protection (Dental/Vision/Hearing, Hospital Indemnity, Cancer).
