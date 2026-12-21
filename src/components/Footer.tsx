@@ -50,8 +50,8 @@ export function Footer() {
           <div>
             <div className="text-sm font-semibold text-white">Compliance</div>
             <p className="mt-3 text-sm leading-6 text-white/80">
-              Vital Edge Insurance is operated by Patrick Mackin IV, an independent licensed Florida health insurance
-              broker (NPN 21729046, FL License #G275791). Plan availability varies by state, county, ZIP code, carrier,
+              Vital Edge Insurance is operated by Patrick Mackin IV, an independent licensed health insurance
+              broker headquartered in Jacksonville, FL (NPN 21729046, FL License #G275791). Plan availability varies by state, county, ZIP code, carrier,
               eligibility, and enrollment timing.
             </p>
             <div className="mt-4 flex flex-wrap gap-4 text-sm">
