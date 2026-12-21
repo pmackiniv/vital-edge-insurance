@@ -75,7 +75,7 @@ export function TopBar() {
         <div className="flex min-h-11 items-center justify-between gap-3 py-2">
           <div className="flex min-w-0 items-center gap-4 text-sm text-black/80">
             <a className="font-medium hover:text-black" href={`tel:${site.phoneE164}`}>
-              Call Now
+              Speak with a licensed agent
             </a>
             <a className="hidden font-medium hover:text-black sm:inline" href={`mailto:${site.email}`}>
               Email Us
