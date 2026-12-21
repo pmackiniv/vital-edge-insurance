@@ -174,15 +174,15 @@ export function Header() {
 
             <div className="hidden items-center gap-3 lg:flex">
               <motion.div whileHover={{ y: -1 }} whileTap={{ y: 0 }}>
-                <Link
-                  href="/contact"
+                <a
+                  href={site.primaryCta.href}
                   className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[var(--ve-teal)] px-5 py-2.5 text-sm font-extrabold text-white shadow-[0_14px_34px_rgba(0,63,69,0.22)] hover:bg-[var(--ve-teal-2)] focus:outline-none focus:ring-2 focus:ring-[var(--ve-teal)]/30"
                 >
                   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8">
                     <path d="M7.6 4.2 5.3 6.5c-.8.8-.8 2.1-.2 3.2 2 3.8 5.4 7.2 9.2 9.2 1.1.6 2.4.6 3.2-.2l2.3-2.3-4-3-1.8 1.8c-2.3-1.1-4.1-2.9-5.2-5.2l1.8-1.8-3-4Z" />
                   </svg>
                   {site.primaryCta.label}
-                </Link>
+                </a>
               </motion.div>
             </div>
 
@@ -318,13 +318,13 @@ export function Header() {
                     })}
                   </nav>
                   <div className="flex flex-col gap-3">
-                    <Link
-                      href="/contact"
+                    <a
+                      href={site.primaryCta.href}
                       onClick={deferCloseMobileNav}
                       className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[var(--ve-teal)] px-4 py-2 text-sm font-bold text-white hover:bg-[var(--ve-teal-2)]"
                     >
                       {site.primaryCta.label}
-                    </Link>
+                    </a>
                     <a
                       href={`tel:${site.phoneE164}`}
                       onClick={deferCloseMobileNav}
