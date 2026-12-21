@@ -184,7 +184,7 @@ export function AIChatPanel({ onPatrickHandoffNeeded, displayMode = "page", seed
     if (needsPatrickHandoff(text)) {
       onPatrickHandoffNeeded?.(text);
       setHandoffNotice(
-        "This question needs licensed-agent follow-up after required disclosures and scope steps. Vital Guide is opening the callback form so Patrick Mackin IV can respond.",
+        "This question needs licensed-agent follow-up after required disclosures and scope steps. Vital Guide is opening the callback form so a licensed agent can respond.",
       );
       return;
     }
@@ -241,7 +241,7 @@ export function AIChatPanel({ onPatrickHandoffNeeded, displayMode = "page", seed
       {!isWidget ? (
         <p className="shrink-0 border-b border-black/5 bg-white px-4 py-2 text-xs leading-5 text-slate-600">
           General Medicare education and next steps. For plan-specific questions, provider or drug checks, or enrollment
-          recommendations, book a call with Patrick Mackin IV after required disclosures and scope steps.
+          recommendations, book a call with a licensed agent after required disclosures and scope steps.
         </p>
       ) : null}
 
@@ -275,7 +275,7 @@ export function AIChatPanel({ onPatrickHandoffNeeded, displayMode = "page", seed
                 <p className="mt-1">
                   Ask a general question about Medicare, Medigap, ancillary coverage, enrollment timing, or how to
                   prepare. For anything specific to your plans, doctors, or prescriptions, I&rsquo;ll point you to
-                  Patrick.
+                  a licensed agent.
                 </p>
               </div>
             </div>
