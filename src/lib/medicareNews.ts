@@ -23,7 +23,7 @@ export type MedicareNewsArticle = {
 export const MANDATORY_CMS_DISCLAIMER =
   "We do not offer every plan available in your area. We represent many organizations which offer several products in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options.";
 
-export const LOOKUP_FALLBACK_LINE = "Can't find the plan you're looking for? Call me!";
+export const LOOKUP_FALLBACK_LINE = "Can't find the plan you're looking for? Call us!";
 
 export const PATRICK_POSITIONING_LINE =
   "I am Patrick Mackin IV, founder of Vital Edge Insurance and an independent licensed Medicare broker (NPN 21729046, FL License #G275791) serving clients nationwide. I am the product: a real person who works for my clients all through 2027 and for the rest of their lives, not someone who disappears after an enrollment.";
