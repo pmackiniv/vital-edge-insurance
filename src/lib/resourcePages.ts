@@ -60,7 +60,7 @@ const medicareDisclosure =
   "Plan availability and eligibility vary by county and individual circumstances. Vital Edge Insurance is not connected with or endorsed by the U.S. Government or the federal Medicare program. Plan-specific Medicare Advantage or Part D discussions require appropriate appointment documentation.";
 
 const tpmoDisclosure =
-  "We do not offer every plan available in your area. We represent many organizations which offer several products in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options. You may also contact 1-800-MEDICARE (TTY users should call 1-877-486-2048), 24 hours a day, 7 days a week, or your local State Health Insurance Assistance Program (SHIP) to get information on all of your options. Can't find the plan you're looking for? Call me!";
+  "We do not offer every plan available in your area. We represent many organizations which offer several products in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options. You may also contact 1-800-MEDICARE (TTY users should call 1-877-486-2048), 24 hours a day, 7 days a week, to get information on all of your options. Can't find the plan you're looking for? Call us!";
 
 const coreLinks = [
   { label: "Medicare 101", href: "/medicare-101" },
