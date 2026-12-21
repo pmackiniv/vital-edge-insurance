@@ -43,9 +43,9 @@ export default function EnrollPage() {
       <PremiumInteriorHero
         eyebrow="Secure External Links"
         title="Compare Medicare Plans Online"
-        subtitle="Browse the plans available through Patrick’s secure SunFire plan finder at your own pace. No appointment is needed to open it. Licensed-agent help is available when you want it."
+        subtitle="Browse the plans available through the secure SunFire plan finder at your own pace. No appointment is needed to open it. Licensed-agent help is available when you want it."
         actions={[
-          { label: "Request a Call", href: "/contact", kind: "primary" },
+          { label: "Speak with a licensed agent", href: "tel:+13529662757", kind: "primary" },
           { label: "Medicare Guidance", href: "/medicare", kind: "gold" },
         ]}
       >
@@ -83,7 +83,7 @@ export default function EnrollPage() {
               The online tool does not show every carrier or plan. A missing plan does not necessarily mean it is unavailable in your area. Availability also varies by location and plan year.
             </p>
             <p className="mt-3">
-              <Link href="/schedule" className="font-bold underline underline-offset-4">Book a call with Patrick</Link> or <Link href="/contact" className="font-bold underline underline-offset-4">request follow-up</Link> if you need help checking an option. New to Medicare? Start with the <Link href="/turning-65-medicare" className="font-bold underline underline-offset-4">Turning 65 guide</Link>.
+              <Link href="/schedule" className="font-bold underline underline-offset-4">Book a call with a licensed agent</Link> or <Link href="/contact" className="font-bold underline underline-offset-4">request follow-up</Link> if you need help checking an option. New to Medicare? Start with the <Link href="/turning-65-medicare" className="font-bold underline underline-offset-4">Turning 65 guide</Link>.
             </p>
           </PremiumContentBand>
         </div>
